@@ -12,10 +12,10 @@ Once you've done that go to your forked version of the repository and navigate t
 
 If the language file already exists you can edit the file if you want to improve it but please do not change the en_us file or the en_gb file
 
-Click 'Create new file' and name it "xx_xx.json" where "xx_xx" is the locale code [which you can find here](http://minecraft.gamepedia.com/Language)
+Click 'Create new file' and name it "xx_xx.json" where "xx_xx" is the locale code (in-game) [which you can find here](http://minecraft.gamepedia.com/Language)
 So if you wanted to translate the mod into French you would name the file "fr_fr.json" (for real!)
 
-Now to translate the mod, copy everything from "en_us.json"
+Now to translate the mod, copy everything from "en_us.json" which can be found [here](https://raw.githubusercontent.com/Wehavecookies56/Kingdom-Keys/master/src/generated/resources/assets/kingdomkeys/lang/en_us.json)
 It should look something like this
 ![Language file](https://i.imgur.com/5pQvtJf.png)
 
